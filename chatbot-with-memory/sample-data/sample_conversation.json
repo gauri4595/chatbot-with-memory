@@ -1,0 +1,5 @@
+[
+  {"role":"user","text":"My name is Gauri."},
+  {"role":"assistant","text":"Nice to meet you, Gauri."},
+  {"role":"user","text":"I like building useful AI applications."}
+]
